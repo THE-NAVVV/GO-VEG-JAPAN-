@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partnerships — Go Veg Japan</title>
+<meta name="description" content="Partner with Go Veg Japan — collaborating with healthcare companies, universities, NGOs, governments and food & wellness brands on holistic community wellbeing.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+
+<!-- Animation libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+</head>
+<body>
+
+<!-- ===== FILM GRAIN ===== -->
+<div class="film-grain"></div>
+
+<!-- ===== HOME BUTTON ===== -->
+<a class="home-fab" href="index.html" aria-label="Back to home" data-magnetic>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9a1 1 0 0 0 1 1H9a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h2.5a1 1 0 0 0 1-1v-9"/></svg>
+  <span class="home-fab-text">Home</span>
+</a>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <a class="nav-brand" id="navBrand" href="index.html" style="text-decoration:none">
+    <img src="assets/logo-full-green.svg" alt="Go Veg Japan" style="height:145px;width:auto;display:block;flex-shrink:0">
+  </a>
+  <button class="hamburger-btn" id="hamburgerBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navRight">
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+  <div class="nav-right" id="navRight">
+    <a class="nav-link" href="index.html#about">Story</a>
+    <a class="nav-link" href="index.html#pantry">Pantry</a>
+    <a class="nav-link" href="index.html#experiences">Experiences</a>
+    <a class="nav-link" href="index.html#community">Community</a>
+    <a class="nav-link" href="blog.html">Blog</a>
+    <a class="nav-link is-current" href="partnerships.html">Partnerships</a>
+    <a class="btn-primary" data-magnetic href="index.html#membership">Free Membership</a>
+  </div>
+  <div class="nav-overlay" id="navOverlay"></div>
+</nav>
+
+<!-- ===== PARTNERSHIPS HERO ===== -->
+<section class="hero partner-hero" data-screen-label="Partnerships Hero">
+  <div class="hero-wash hero-wash-1"></div>
+  <div class="hero-wash hero-wash-2"></div>
+  <div id="petalContainer"></div>
+
+  <div class="hero-inner partner-hero-inner">
+    <div class="hero-text" style="flex:1 1 100%;max-width:780px;text-align:center;margin:0 auto">
+      <div class="hero-elem hero-badge" style="position:static;margin-left:auto;margin-right:auto;margin-bottom:24px;">
+        <span class="hero-badge-dot"></span>
+        <span class="hero-badge-text">Collaborate With Go Veg Japan</span>
+      </div>
+      <h1 class="hero-elem hero-title">Partner with <em>Go Veg Japan</em></h1>
+      <p class="hero-elem hero-sub" style="margin-left:auto;margin-right:auto;text-align:center">Together we can support building healthier communities through dietary education, healthcare promotion, and human resource fostering.</p>
+      <div class="hero-elem hero-actions" style="justify-content:center;margin-top:48px;">
+        <button class="btn-cta" data-magnetic data-scroll-to="partnerForm">Start an Inquiry</button>
+        <button class="btn-ghost" data-magnetic data-scroll-to="partnerWhy">Why Partner With Us</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-cue" data-scroll-to="partnerWho" style="left:50%;transform:translateX(-50%) translateY(14px);">
+    <span class="scroll-cue-text">Scroll</span>
+    <span class="scroll-cue-line"></span>
+  </button>
+</section>
+
+<!-- ===== WHO WE COLLABORATE WITH ===== -->
+<section id="partnerWho" class="section-pad" data-screen-label="Who We Collaborate With">
+  <div class="section-inner">
+    <div class="partner-block-head" data-reveal>
+      <div class="eyebrow">Working together</div>
+      <h2 class="section-h2">Who We Collaborate With</h2>
+    </div>
+    <div class="partner-pills" data-reveal-group>
+      <span class="partner-pill light">Healthcare Companies</span>
+      <span class="partner-pill light">Schools &amp; Academic Institutions</span>
+      <span class="partner-pill light">Research Organizations</span>
+      <span class="partner-pill light">Municipal Governments</span>
+      <span class="partner-pill light">Non-Governmental Organizations</span>
+      <span class="partner-pill light">Food &amp; Wellness Brands</span>
+      <span class="partner-pill light">Community Organizations</span>
+      <span class="partner-pill light">Farms &amp; Estates</span>
+      <span class="partner-pill light">Restaurants &amp; Markets</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY PARTNER WITH US ===== -->
+<section id="partnerWhy" class="section-pad partnerships-section" data-screen-label="Why Partner With Us">
+  <div class="partnerships-glow"></div>
+  <div class="section-inner" style="position:relative">
+    <div class="foods-head" data-reveal>
+      <div class="eyebrow" style="color:var(--green-light)">Collaboration opportunities</div>
+      <h2 class="section-h2" style="color:var(--cream)">Why Partner With Us</h2>
+      <p class="section-p" style="color:#bcc9b2">Examples of how we can team up with for better social commitment</p>
+    </div>
+    <div class="partner-grid" data-reveal-group>
+      <div class="partner-card">
+        <div class="partner-card-title">Community Wellness Programs</div>
+        <div class="partner-card-desc">Co-design programs that bring holistic, food-first wellbeing to the neighbourhoods that need it most.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Educational Workshops</div>
+        <div class="partner-card-desc">Run hands-on workshops together — cooking, self-care and food literacy for schools and community groups.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Health Awareness Campaigns</div>
+        <div class="partner-card-desc">Pair your reach with our table — campaigns that turn everyday food choices into lasting habits.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Sustainable Food Initiatives</div>
+        <div class="partner-card-desc">Partner on sourcing, growing and sharing food in ways that are kind to people and to place.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Local Community Projects</div>
+        <div class="partner-card-desc">Back projects that strengthen the neighbourhoods we already work in, season by season.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Research Collaborations</div>
+        <div class="partner-card-desc">Study the association between dietary habit, demographics and wellbeing alongside us, with real community access.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Sponsorship Opportunities</div>
+        <div class="partner-card-desc">Support various events and gatherings that carry your name into a caring, growing community.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Employee Wellness Tie-Ups</div>
+        <div class="partner-card-desc">Bring seasonal letters, tastings and self-care sessions to your team as part of a shared wellbeing benefit.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Cultural Exchange Programs</div>
+        <div class="partner-card-desc">Bridge Japanese food tradition with local culture through joint events, tastings and storytelling.</div>
+      </div>
+      <div class="partner-card">
+        <div class="partner-card-title">Long-Term Strategic Alliances</div>
+        <div class="partner-card-desc">Build an ongoing partnership rather than a one-off project — shared goals, revisited each season.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INQUIRY FORM ===== -->
+<section id="partnerForm" class="section-pad" data-screen-label="Partnership Inquiry">
+  <div class="section-inner" style="max-width:680px">
+    <div class="partner-form-wrap light" data-reveal id="partnerFormWrap">
+      <div class="partner-form-head">
+        <div class="eyebrow">Get in touch</div>
+        <h3 class="benefits-h3">Tell us about your organization</h3>
+      </div>
+      <div class="partner-thanks" id="partnerThanks">Thank you. We'll contact you shortly.</div>
+      <form class="partner-form" id="partnerFormEl">
+        <div class="partner-form-row">
+          <input type="text" required placeholder="Organization Name" class="newsletter-input partner-input">
+          <input type="text" required placeholder="Contact Person" class="newsletter-input partner-input">
+        </div>
+        <div class="partner-form-row">
+          <input type="email" required placeholder="Email" class="newsletter-input partner-input">
+          <input type="tel" placeholder="Phone" class="newsletter-input partner-input">
+        </div>
+        <select required class="newsletter-input partner-input partner-select">
+          <option value="" disabled selected>Organization Type</option>
+          <option>Private Company</option>
+          <option>Academic Institution</option>
+          <option>Public Organization</option>
+          <option>Government</option>
+          <option>Other</option>
+        </select>
+        <textarea required placeholder="Message" class="newsletter-input partner-textarea" rows="4"></textarea>
+        <button type="submit" class="btn-subscribe partner-submit" data-magnetic>Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" data-screen-label="Footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="footer-logo" href="index.html" style="text-decoration:none">
+        <img src="assets/logo-icon-cream.png" alt="" width="38" height="38" style="display:block">
+        <span class="footer-logo-text">GO VEG JAPAN</span>
+      </a>
+      <p class="footer-desc">A quiet approach to holistic wellbeing — Japanese food traditions, gentle self-care, and a caring local community, brought to one table by Marie.</p>
+      <a href="https://www.instagram.com/go_veg_japan/" target="_blank" rel="noopener" class="footer-ig" data-magnetic>
+        <span class="footer-ig-dot"></span>Follow @go_veg_japan
+      </a>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <div class="footer-links">
+          <a class="footer-link" href="index.html#about">Our Philosophy</a>
+          <a class="footer-link" href="index.html#rituals">A Gentle Week</a>
+          <a class="footer-link" href="index.html#pantry">The Pantry</a>
+          <a class="footer-link" href="index.html#experiences">Experiences</a>
+          <a class="footer-link" href="index.html#community">Community</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/go_veg_japan/" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+          <a class="footer-link" href="blog.html">Blog</a>
+          <a class="footer-link" href="partnerships.html">Partnerships</a>
+          <a class="footer-link" href="index.html#membership">Membership</a>
+          <a class="footer-link" href="index.html#membership">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Legal</div>
+        <div class="footer-links">
+          <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 GO VEG JAPAN by Marie. Made with care.</span>
+    <span class="footer-tagline">We are what we eat. Eat gently, together.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  /* Partnerships page: in-page scroll handling + inquiry form submit */
+  (function () {
+    function ready(fn) {
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+      else fn();
+    }
+    ready(function () {
+      var form = document.getElementById('partnerFormEl');
+      var wrap = document.getElementById('partnerFormWrap');
+      var PARTNERSHIP_SHEET_URL = 'https://script.google.com/macros/s/AKfycbweTlvC-yk6Ok7tGPuap3R-EebplSmLxyQQIo5NeeQyOfnj01dcFcqsSMokynJE7Rsd-w/exec';
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var inputs = form.querySelectorAll('.partner-input');
+          var payload = {
+            orgName: inputs[0] ? inputs[0].value : '',
+            contactPerson: inputs[1] ? inputs[1].value : '',
+            email: inputs[2] ? inputs[2].value : '',
+            phone: inputs[3] ? inputs[3].value : '',
+            orgType: inputs[4] ? inputs[4].value : '',
+            message: form.querySelector('.partner-textarea') ? form.querySelector('.partner-textarea').value : ''
+          };
+
+          try {
+            fetch(PARTNERSHIP_SHEET_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(payload)
+            }).catch(function (err) { console.warn('Partnership sheet sync failed:', err); });
+          } catch (err) {}
+
+          if (wrap) wrap.classList.add('is-submitted');
+        });
+      }
+    });
+  })();
+</script>
+</body>
+</html>
